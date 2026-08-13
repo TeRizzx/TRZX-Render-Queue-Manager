@@ -1,0 +1,17 @@
+{
+  "theme": "spider",
+  "default_blender_path": "",
+  "window_geometry": null,
+  "post_render_action": "none",
+  "play_sound_on_complete": true,
+  "show_desktop_notification": true,
+  "open_output_on_complete": false,
+  "autosave_queue": true,
+  "recover_crashed_queue": true,
+  "max_log_lines_console": 2000,
+  "recent_project_limit": 15,
+  "default_render_mode": "GLOBAL",
+  "auto_zip_output": false,
+  "last_project_dir": "",
+  "require_gpu_rendering": false
+}

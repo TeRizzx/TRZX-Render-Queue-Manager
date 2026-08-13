@@ -1,0 +1,25 @@
+2026-07-09 07:15:18 | INFO     | trzx | ============================================================
+2026-07-09 07:15:18 | INFO     | trzx | TRZX Test logging initialized at 2026-07-09T07:15:18.921526
+2026-07-09 07:15:18 | INFO     | trzx | ============================================================
+2026-07-09 07:15:18 | INFO     | trzx.queue_manager | Queue saved to /home/claude/trzx_project/TRZX render queue V.11SC/settings/queue_autosave.json
+2026-07-09 07:15:18 | INFO     | trzx.queue_manager | Queue loaded from /home/claude/trzx_project/TRZX render queue V.11SC/settings/queue_autosave.json (0 job(s))
+2026-07-09 07:15:18 | INFO     | trzx.queue_manager | Recovered queue from previous session (crash recovery).
+2026-07-09 07:15:18 | INFO     | trzx.blender_detector | Detected 0 Blender installation(s)
+2026-07-09 07:15:18 | ERROR    | trzx.mobile_companion | The 'websockets' package is required for Mobile Companion. Install it with: pip install websockets
+2026-07-09 07:15:19 | WARNING  | trzx.system_monitor | System monitor read failed: [Errno 2] No such file or directory: 'C:\\'
+2026-07-09 07:15:19 | INFO     | trzx.queue_manager | Queue saved to /home/claude/trzx_project/TRZX render queue V.11SC/settings/queue_autosave.json
+2026-07-09 07:15:19 | INFO     | trzx.project_manager | Project saved to /tmp/tmpi5vny0sg/myproj.trzx
+2026-07-09 07:15:19 | INFO     | trzx.queue_manager | Queue saved to /home/claude/trzx_project/TRZX render queue V.11SC/settings/queue_autosave.json
+2026-07-09 07:15:19 | INFO     | trzx.queue_manager | Queue saved to /home/claude/trzx_project/TRZX render queue V.11SC/settings/queue_autosave.json
+2026-08-13 12:33:59 | INFO     | trzx | ============================================================
+2026-08-13 12:33:59 | INFO     | trzx | TRZX Render Queue Management logging initialized at 2026-08-13T12:33:59.504034
+2026-08-13 12:33:59 | INFO     | trzx | ============================================================
+2026-08-13 12:33:59 | INFO     | trzx.file_association | Registered .trzx file association for the current user.
+2026-08-13 12:33:59 | INFO     | trzx.settings | Loaded settings from D:\MHC\TRZX Render Queue\TRZX_render_queue_V16_STABLE_Spider_Edition_\TRZX render queue V.11SC\settings\app_settings.json
+2026-08-13 12:34:02 | INFO     | trzx.queue_manager | Queue saved to D:\MHC\TRZX Render Queue\TRZX_render_queue_V16_STABLE_Spider_Edition_\TRZX render queue V.11SC\settings\queue_autosave.json
+2026-08-13 12:34:02 | INFO     | trzx.queue_manager | Queue loaded from D:\MHC\TRZX Render Queue\TRZX_render_queue_V16_STABLE_Spider_Edition_\TRZX render queue V.11SC\settings\queue_autosave.json (0 job(s))
+2026-08-13 12:34:02 | INFO     | trzx.queue_manager | Recovered queue from previous session (crash recovery).
+2026-08-13 12:34:03 | INFO     | trzx.blender_detector | Detected 3 Blender installation(s)
+2026-08-13 12:34:03 | INFO     | trzx.main | Main window ready.
+2026-08-13 12:34:03 | INFO     | trzx.mobile_companion | Mobile Companion server listening on port 8765
+2026-08-13 12:34:22 | INFO     | trzx.queue_manager | Queue saved to D:\MHC\TRZX Render Queue\TRZX_render_queue_V16_STABLE_Spider_Edition_\TRZX render queue V.11SC\settings\queue_autosave.json
